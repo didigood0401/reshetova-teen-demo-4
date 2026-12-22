@@ -395,6 +395,16 @@ nav a:hover{background:rgba(248,241,228,.16)}
 .ribbon text{white-space:pre}
 .ribbon .sym{font-size:1.45em;opacity:.9}
 
+/* портрет: выходит из кремовой арки, без размытия снизу */
+.me{aspect-ratio:842/1247;width:min(440px,90%)}
+.me .blob{left:3%;right:3%;top:20%;bottom:0;border-radius:50%/40%;animation:none}
+.me .clip{position:absolute;left:3%;right:3%;top:0;bottom:0;z-index:2;overflow:hidden;border-radius:0 0 50% 50%/0 0 32% 32%}
+.me img.cut{width:100%;height:100%;object-fit:cover;object-position:50% 0;-webkit-mask:none;mask:none}
+.me .ring{inset:16% -5% -3% -5%}.me .ring.r2{inset:22% 0 2% 0}
+.me .fluff{left:-16%;bottom:-4%}
+@media(max-width:980px){.me{width:min(340px,80%)}}
+.me .blob{background:radial-gradient(120% 90% at 50% 20%,#b4502f 0%,#8a3a1f 55%,#6f2a15 100%);box-shadow:inset 0 0 0 2px rgba(248,241,228,.18)}
+
 .fluff{position:absolute;width:250px;z-index:4;pointer-events:auto}
 .fluff .fb{position:relative;aspect-ratio:520/560;animation:breathe 3.6s ease-in-out infinite;transform-origin:50% 100%;transition:transform .5s var(--e)}
 @keyframes breathe{50%{transform:scale(1.025,.975)}}
@@ -435,7 +445,7 @@ nav a:hover{background:rgba(248,241,228,.16)}
     </div>
     <div class="me">
       <div class="ring"></div><div class="ring r2"></div><div class="blob"></div>
-      <img class="cut" src="img/me-520.webp" srcset="img/me-520.webp 520w, img/me-1000.webp 1000w" sizes="(max-width:980px) 84vw, 480px" width="520" height="650" alt="Юлия Решетова" fetchpriority="high">
+      <div class="clip"><img class="cut" src="img/me2-520.webp" srcset="img/me2-520.webp 520w, img/me2-1000.webp 1000w" sizes="(max-width:980px) 84vw, 460px" width="520" height="770" alt="Юлия Решетова" fetchpriority="high"></div>
       <div class="fluff fh" aria-hidden="true"><div class="fb">
 <img src="img/fluff-honey.webp" width="520" height="560" alt="" loading="lazy" decoding="async">
 <svg class="eyes" viewBox="0 0 520 560"><defs>
