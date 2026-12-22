@@ -385,6 +385,40 @@ nav a:hover{background:rgba(248,241,228,.16)}
 @media(max-width:900px){.vgrid{grid-template-columns:1fr 1fr}}
 @media(max-width:420px){.val{font-size:15px;padding:18px}}
 
+/* ===== спокойнее: меньше блоки, не жирно, без бегущих лент ===== */
+.d{font-weight:600;letter-spacing:0}
+.hero{min-height:auto;padding:120px 0 70px}
+.hero h1{font-size:clamp(36px,5vw,72px)}
+.zan.cpanel{border-radius:0 0 70px 70px}
+.intro{padding:110px 0 60px}
+.zhead{padding:30px 0 20px}
+.zhead h2{font-size:clamp(22px,2.6vw,36px)}
+.zrow{padding:40px 0}
+.zrow h3{font-size:clamp(20px,2.1vw,30px);font-weight:600}
+.zc{width:100%;max-width:500px;margin-left:auto}
+.zrow:nth-child(even) .zc{margin-left:0;margin-right:auto}
+.words span{font-weight:400}
+.vals>h3,.dir h3{font-weight:600}
+.author{padding:90px 0 80px}
+.author h2{font-size:clamp(24px,3vw,42px)}
+.stack{width:min(420px,100%)}
+.msec{background:var(--cream);color:var(--ink);position:relative;z-index:2;border-radius:0;margin-top:0;padding:70px 0 0}
+.msec .wave{top:-79px}
+.mwrap{padding:0 0 80px}
+.mcard{padding:clamp(34px,4.5vw,64px) clamp(22px,4vw,64px);border-radius:44px}
+.mcard h2{font-size:clamp(20px,2.4vw,34px)}
+.mb h3{font-weight:600}
+.edu{padding:70px 0 80px}
+.edu .ec .y{font-weight:600}
+.contact{padding:70px 0 0}
+.contact h2{font-size:clamp(22px,2.8vw,38px)}
+.foot{margin-top:56px;padding:26px 0 26px}
+.bk h3{font-weight:600}
+.cat h2{font-size:clamp(22px,2.8vw,38px)}
+.bhero{padding:110px 0 70px!important}
+@media(max-width:980px){.zc{margin:0 auto!important}}
+@media(max-width:560px){.zan.cpanel{border-radius:0 0 44px 44px}}
+
 .fluff{position:absolute;width:250px;z-index:4;pointer-events:auto}
 .fluff .fb{position:relative;aspect-ratio:520/560;animation:breathe 3.6s ease-in-out infinite;transform-origin:50% 100%;transition:transform .5s var(--e)}
 @keyframes breathe{50%{transform:scale(1.025,.975)}}
@@ -411,7 +445,7 @@ nav a:hover{background:rgba(248,241,228,.16)}
 <div class="cname d" id="cname"><span>Юлия Решетова</span></div>
 <header id="hdr">
   <a href="#top" class="logo">Юлия Решетова<small>методолог · педагог · автор книг</small></a>
-  <nav><a href="#method">Методолог</a><a href="#author">Автор книг</a><a href="#zan">Занятия</a><a href="#edu">Образование</a><a href="#contact">Контакты</a></nav>
+  <nav><a href="#zan">Занятия</a><a href="#author">Издания</a><a href="#method">Методолог</a><a href="#edu">Образование</a><a href="#contact">Контакты</a></nav>
   <a class="pill or" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Написать</a>
 </header>
 
@@ -441,42 +475,36 @@ nav a:hover{background:rgba(248,241,228,.16)}
   </div>
 </section>
 
-<!-- 2. ИНТРО -->
-<section class="cpanel">
+<!-- 2. ИНТРО + О СЕБЕ + ЦЕННОСТИ + НАПРАВЛЕНИЯ (порядок таплинка) -->
+<section class="cpanel zan" id="zan">
   <div class="wave"></div>
-  <div class="fluff fp peek" aria-hidden="true"><div class="fb">
-<img src="img/fluff-milk.webp" width="520" height="560" alt="" loading="lazy" decoding="async">
-<svg class="eyes" viewBox="0 0 520 560"><defs>
-<radialGradient id="scfp" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset=".7" stop-color="#f3eee6"/><stop offset="1" stop-color="#cfc6b8"/></radialGradient>
-<radialGradient id="irfp" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#5a3a24"/><stop offset=".65" stop-color="#24140b"/><stop offset="1" stop-color="#0d0704"/></radialGradient></defs>
-<g class="eye" data-cx="195" data-cy="235"><ellipse cx="195" cy="235" rx="50" ry="56" fill="url(#scfp)"/><g class="pu"><circle cx="195" cy="240" r="30" fill="url(#irfp)"/><circle cx="207" cy="226" r="10" fill="#fff"/><circle cx="184" cy="254" r="4" fill="#fff" opacity=".7"/></g></g>
-<g class="eye" data-cx="325" data-cy="235"><ellipse cx="325" cy="235" rx="50" ry="56" fill="url(#scfp)"/><g class="pu"><circle cx="325" cy="240" r="30" fill="url(#irfp)"/><circle cx="337" cy="226" r="10" fill="#fff"/><circle cx="314" cy="254" r="4" fill="#fff" opacity=".7"/></g></g>
-<ellipse cx="260" cy="318" rx="16" ry="9" fill="#3a2214" opacity=".75"/></svg>
-<div class="book" style="--cv:#c35230;--ink:#fff8ec"><div class="bk3"><div class="cov"><span>Сказки</span><i></i></div><div class="pages"></div></div></div>
-<img class="paws" src="img/fluff-milk-paws.webp" width="520" height="560" alt="" loading="lazy" decoding="async">
-</div></div>
   <div class="wrap intro">
     <div class="cubebox" title="Нажмите, чтобы бросить кубик" aria-hidden="true"><div class="scene"><div class="cube"><i style="background-image:url(img/cube4.webp)"></i><i style="background-image:url(img/cube2.webp)"></i><i style="background-image:url(img/cube0.webp)"></i><i style="background-image:url(img/cube5.webp)"></i><i style="background-image:url(img/cube1.webp)"></i><i style="background-image:url(img/cube3.webp)"></i></div></div><div class="cshadow"></div></div>
     <p class="say2 rv">Создаю полезный контент на стыке <em>педагогики</em>, <em>психологии</em>, <em>нейропсихологии</em> и <em>живой практики</em> – именно в такой связке обучение остаётся бережным и при этом помогает дошкольникам мягко расти, развиваться через интерес и собирать крепкую базу, а подросткам – находить опору в себе, мыслить шире, уверенно идти к целям и добиваться успеха.</p>
   </div>
-  <!-- 3. МЕТОДОЛОГ -->
-  <div class="wrap mwrap" id="method">
-    <div class="mcard" data-ff="5">
-      <div class="glow"></div>
-      <h2 class="d rvh"><span class="ln"><span>Методолог и педагогический</span></span><span class="ln"><span><span class="o">дизайнер</span> образовательных</span></span><span class="ln"><span>проектов и курсов</span></span></h2>
-      <p class="rv">Веду проект от первой задумки до полного завершения: придумываю, чему именно научатся участники и как они смогут применить это в жизни.</p>
-      <div class="mgrid">
-        <div class="mb rv"><h3>В курсах и программах для подростков</h3><p>Архитектура, формат и содержание, логика пути ученика, сценарии уроков и встреч, интерактивы, тренажёры, задания и практики, механики вовлечения, гайды и опоры для команды, а также доработка на каждом этапе до конца курса.</p></div>
-        <div class="mb rv"><h3>В проектах для дошкольников<small>приложения и офлайн-занятия</small></h3><p>Концепция и сценарии (в том числе циклы живых занятий, аудиосказки и развивающие активности), игровые механики, редактура и педагогическая экспертиза под возраст, связка контента с экранами интерфейса (для приложений).</p></div>
-      </div>
-      <a class="pill or rv" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Обсудить проект →</a>
+  <div class="wrap zhead">
+    <h2 class="d rvh"><span class="ln"><span>Развивающие занятия,</span></span><span class="ln"><span class="t">эмоциональный интеллект</span></span><span class="ln"><span>и мастер-классы</span></span></h2>
+    <div class="rv">
+      <p>Работаю с детьми дошкольного возраста и сопровождаю их родителей в период раннего развития.</p>
+      <p>На занятиях мы познаём мир через игру, развиваем речь и внимание, мышление и моторику, эмоциональный интеллект, раскрываем творческий потенциал.</p>
+      <p>Я создаю пространство, где ребёнку комфортно и интересно: он с удовольствием проявляет себя, задаёт вопросы, пробует новое, учится дружить и понимать других, справляться с эмоциями и радоваться открытиям.</p>
     </div>
+  </div>
+  <div class="wrap vals">
+    <h3 class="d rvh"><span class="ln"><span>Мои <span class="t">ценности</span></span></span></h3>
+    <div class="vgrid"><div class="val rv" style="background:var(--terra);color:#fff;--r:-2deg"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 34C8 25 6 15 13 12c3-1 5 1 7 4 2-3 4-5 7-4 7 3 5 13-7 22Z"/></svg><span>искренность и открытость</span></div><div class="val rv" style="background:var(--orange);color:var(--ink);--r:1.5deg"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="12"/><path d="M14 22c2 3 10 3 12 0M15 16h.1M25 16h.1"/></svg><span>уважение к личности ребёнка</span></div><div class="val rv" style="background:var(--honey);color:var(--ink);--r:-1deg"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 34V12M20 12c10 4 12 14 4 20M20 12C10 16 8 26 16 32"/></svg><span>экологичный подход без гаджетов и мультфильмов</span></div><div class="val rv" style="background:var(--rose);color:var(--ink);--r:2deg"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6l4 9 10 1-7.5 6.8 2.2 9.8L20 27.6 11.3 32.6l2.2-9.8L6 16l10-1Z"/></svg><span>развитие через игру и радость открытия</span></div></div>
+    <div class="dir rv"><h3 class="d">Направления занятий</h3><span class="fmt">индивидуальный и групповой формат (2+)</span></div>
+  </div>
+  <div class="wrap zlist">
+    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>01</b></span><h3>Развивающие занятия</h3><p>Занятия проходят в игровой форме, чтобы обучение было лёгким и интересным. Ребёнок тренирует внимание, память и мышление, развивает речь, воображение и физическую активность. Каждое упражнение превращается в увлекательное приключение, где можно радоваться результатам и гордиться своими успехами.</p><div class="words"><span class="s3" style="--r:-3deg">внимание</span><span class="s2" style="--r:2deg">мышление</span><span class="s1" style="--r:-1deg">моторика</span><span class="s3" style="--r:4deg">речь</span><span class="s4" style="--r:-2deg">воображение</span></div><div class="reels rv"><button class="reel" aria-label="Включить звук"><video src="v/r1.mp4" poster="v/r1.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button><button class="reel" aria-label="Включить звук"><video src="v/r2.mp4" poster="v/r2.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button><button class="reel" aria-label="Включить звук"><video src="v/r3.mp4" poster="v/r3.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button></div></div><div class="zc rv"><div class="ph a"><img src="img/r1-480.webp" srcset="img/r1-480.webp 480w, img/r1-960.webp 731w" sizes="(max-width:980px) 60vw, 360px" width="480" height="720" alt="" decoding="async" loading="lazy"></div><div class="ph b"><img src="img/r2-480.webp" srcset="img/r2-480.webp 480w, img/r2-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/r3-480.webp" srcset="img/r3-480.webp 480w, img/r3-960.webp 731w" sizes="(max-width:980px) 60vw, 360px" width="480" height="720" alt="" decoding="async" loading="lazy"></div><div class="ph d"><img src="img/r4-480.webp" srcset="img/r4-480.webp 480w, img/r4-960.webp 731w" sizes="(max-width:980px) 60vw, 360px" width="480" height="720" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--orange);color:var(--ink)">через игру</span></div></div>
+    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>02</b></span><h3>Эмоциональный интеллект</h3><p>Дети учатся замечать и называть свои чувства, понимать эмоции других и находить способы управлять ими. Сказки, игры, творчество и движение помогают освоить этот важный навык. Развитие эмоционального интеллекта становится основой дружбы, уверенности в себе и гармоничных отношений с окружающими.</p><div class="words"><span class="s3" style="--r:-2deg">чувства</span><span class="s2" style="--r:3deg">эмоции</span><span class="s4" style="--r:-1deg">настроение</span></div></div><div class="zc rv"><div class="ph a"><img src="img/e1-480.webp" srcset="img/e1-480.webp 480w, img/e1-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><div class="ph b"><img src="img/e2-480.webp" srcset="img/e2-480.webp 480w, img/e2-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/e3-480.webp" srcset="img/e3-480.webp 480w, img/e3-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="360" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--rose);color:var(--ink)">чувства</span></div></div>
+    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>03</b></span><h3>Клуб настольных игр</h3><p>Настольные игры развивают внимание, логику и стратегическое мышление, учат усидчивости и терпению. В процессе дети учатся работать в команде: радоваться победам и спокойно относиться к поражениям. Настоящая ценность клуба – это новые знания, навыки и радость общения.</p><div class="words"><span class="s2" style="--r:-2deg">команда</span><span class="s3" style="--r:3deg">друзья</span><span class="s4" style="--r:-1deg">общение</span></div><div class="reels rv"><button class="reel" aria-label="Включить звук"><video src="v/k1.mp4" poster="v/k1.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button></div></div><div class="zc rv"><div class="ph a"><img src="img/k1-480.webp" srcset="img/k1-480.webp 480w, img/k1-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="360" alt="" decoding="async" loading="lazy"></div><div class="ph b"><img src="img/k2-480.webp" srcset="img/k2-480.webp 480w, img/k2-960.webp 720w" sizes="(max-width:980px) 60vw, 360px" width="480" height="853" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/d3-480.webp" srcset="img/d3-480.webp 480w, img/d3-960.webp 920w" sizes="(max-width:980px) 60vw, 360px" width="480" height="290" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--terra);color:#fff">в команде</span></div></div>
+    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>04</b></span><h3>Творческие мастер-классы и спектакли</h3><p>На мастер-классах и камерных спектаклях с бумажными куклами дети рисуют, лепят, конструируют, создают поделки из разных материалов и проживают живые истории. Это помогает развивать воображение, креативность и уверенность в собственных идеях. Занятия формируют терпение, самостоятельность, речь и умение видеть красоту в самых простых вещах.</p><div class="words"><span class="s4" style="--r:-2deg">креативность</span><span class="s3" style="--r:2deg">фантазия</span><span class="s2" style="--r:-1deg">творчество</span></div><div class="reels rv"><button class="reel" aria-label="Включить звук"><video src="v/t1.mp4" poster="v/t1.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button><button class="reel" aria-label="Включить звук"><video src="v/t2.mp4" poster="v/t2.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button></div></div><div class="zc rv"><div class="ph a live-ph"><div class="live" aria-label="Пальчиковые куклы"><img class="lb" src="img/pup-base.webp" width="900" height="1200" alt="Пальчиковые куклы на руке ребёнка" loading="lazy"><img class="pp" src="img/pup-shark.webp" alt="" style="left:9.50%;top:40.12%;width:18.92%;transform-origin:77.5% 64.3%;--i:0"><img class="pp" src="img/pup-parrot.webp" alt="" style="left:29.67%;top:38.88%;width:10.00%;transform-origin:46.3% 97.6%;--i:1"><img class="pp" src="img/pup-dino.webp" alt="" style="left:36.17%;top:27.69%;width:12.50%;transform-origin:44.2% 98.1%;--i:2"><img class="pp" src="img/pup-mouse.webp" alt="" style="left:44.33%;top:40.25%;width:23.83%;transform-origin:22.7% 97.3%;--i:3"><img class="pp" src="img/pup-frog.webp" alt="" style="left:47.33%;top:55.19%;width:25.33%;transform-origin:21.0% 97.2%;--i:4"></div></div><div class="ph b"><img src="img/t4-480.webp" srcset="img/t4-480.webp 480w, img/t4-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="320" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/t3-480.webp" srcset="img/t3-480.webp 480w, img/t3-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><div class="ph d"><img src="img/t1-480.webp" srcset="img/t1-480.webp 480w, img/t1-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--honey);color:var(--ink)">творчество</span></div></div>
+    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>05</b></span><h3>Книжный клуб для родителей</h3><p>Клуб помогает находить ответы на вопросы воспитания и чувствовать поддержку. Участники читают и обсуждают книги о детях, делятся опытом, знакомятся с новыми подходами и идеями. Это пространство доверия и вдохновения, где родители растут вместе со своими детьми.</p><div class="words"><span class="s3" style="--r:-2deg">поддержка</span><span class="s2" style="--r:2deg">опыт</span><span class="s4" style="--r:-1deg">вдохновение</span></div></div><div class="zc rv"><div class="ph a"><img src="img/d5-480.webp" srcset="img/d5-480.webp 480w, img/d5-960.webp 920w" sizes="(max-width:980px) 60vw, 360px" width="480" height="286" alt="" decoding="async" loading="lazy"></div><div class="ph b"><img src="img/p10-480.webp" srcset="img/p10-480.webp 480w, img/p10-960.webp 706w" sizes="(max-width:980px) 60vw, 360px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/p11-480.webp" srcset="img/p11-480.webp 480w, img/p11-960.webp 704w" sizes="(max-width:980px) 60vw, 360px" width="480" height="406" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--purple);color:#fff">для родителей</span></div></div>
   </div>
 </section>
 
-<div class="ribbon" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path id="rb1" class="band" style="stroke:var(--orange)" d="M-60 150 C 260 30, 520 210, 780 115 S 1240 20, 1520 110"/><text dy="10" style="fill:#2b1a10"><textPath class="rbt" data-dir="1" href="#rb1">педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ педагогика ✦ психология ✦ нейропсихология ✦ живая практика ✦ </textPath></text></svg></div>
-
-<!-- 4. АВТОР КНИГ -->
+<!-- 3. МОИ ИЗДАНИЯ / АВТОР КНИГ -->
 <section class="author" id="author" data-ff="7" data-leaf="4">
   <div class="glow"></div>
   <div class="wrap ag">
@@ -505,34 +533,24 @@ nav a:hover{background:rgba(248,241,228,.16)}
   </div>
 </section>
 
-<!-- 5. ЗАНЯТИЯ -->
-<section class="zan" id="zan">
+<!-- 4. МЕТОДОЛОГ (новый блок) -->
+<section class="msec">
   <div class="wave"></div>
-  <div class="wrap zhead">
-    <h2 class="d rvh"><span class="ln"><span>Развивающие занятия,</span></span><span class="ln"><span class="t">эмоциональный интеллект</span></span><span class="ln"><span>и мастер-классы</span></span></h2>
-    <div class="rv">
-      <p>Работаю с детьми дошкольного возраста и сопровождаю их родителей в период раннего развития.</p>
-      <p>На занятиях мы познаём мир через игру, развиваем речь и внимание, мышление и моторику, эмоциональный интеллект, раскрываем творческий потенциал.</p>
-      <p>Я создаю пространство, где ребёнку комфортно и интересно: он с удовольствием проявляет себя, задаёт вопросы, пробует новое, учится дружить и понимать других, справляться с эмоциями и радоваться открытиям.</p>
+  <div class="wrap mwrap" id="method">
+    <div class="mcard" data-ff="5">
+      <div class="glow"></div>
+      <h2 class="d rvh"><span class="ln"><span>Методолог и педагогический</span></span><span class="ln"><span><span class="o">дизайнер</span> образовательных</span></span><span class="ln"><span>проектов и курсов</span></span></h2>
+      <p class="rv">Веду проект от первой задумки до полного завершения: придумываю, чему именно научатся участники и как они смогут применить это в жизни.</p>
+      <div class="mgrid">
+        <div class="mb rv"><h3>В курсах и программах для подростков</h3><p>Архитектура, формат и содержание, логика пути ученика, сценарии уроков и встреч, интерактивы, тренажёры, задания и практики, механики вовлечения, гайды и опоры для команды, а также доработка на каждом этапе до конца курса.</p></div>
+        <div class="mb rv"><h3>В проектах для дошкольников<small>приложения и офлайн-занятия</small></h3><p>Концепция и сценарии (в том числе циклы живых занятий, аудиосказки и развивающие активности), игровые механики, редактура и педагогическая экспертиза под возраст, связка контента с экранами интерфейса (для приложений).</p></div>
+      </div>
+      <a class="pill or rv" href="https://t.me/yulia_resh" target="_blank" rel="noopener">Обсудить проект →</a>
     </div>
-  </div>
-  <div class="wrap vals">
-    <h3 class="d rvh"><span class="ln"><span>Мои <span class="t">ценности</span></span></span></h3>
-    <div class="vgrid"><div class="val rv" style="background:var(--terra);color:#fff;--r:-2deg"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 34C8 25 6 15 13 12c3-1 5 1 7 4 2-3 4-5 7-4 7 3 5 13-7 22Z"/></svg><span>искренность и открытость</span></div><div class="val rv" style="background:var(--orange);color:var(--ink);--r:1.5deg"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="12"/><path d="M14 22c2 3 10 3 12 0M15 16h.1M25 16h.1"/></svg><span>уважение к личности ребёнка</span></div><div class="val rv" style="background:var(--honey);color:var(--ink);--r:-1deg"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 34V12M20 12c10 4 12 14 4 20M20 12C10 16 8 26 16 32"/></svg><span>экологичный подход без гаджетов и мультфильмов</span></div><div class="val rv" style="background:var(--rose);color:var(--ink);--r:2deg"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6l4 9 10 1-7.5 6.8 2.2 9.8L20 27.6 11.3 32.6l2.2-9.8L6 16l10-1Z"/></svg><span>развитие через игру и радость открытия</span></div></div>
-    <div class="dir rv"><h3 class="d">Направления занятий</h3><span class="fmt">индивидуальный и групповой формат (2+)</span></div>
-  </div>
-  <div class="wrap zlist">
-    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>01</b></span><h3>Развивающие занятия</h3><p>Занятия проходят в игровой форме, чтобы обучение было лёгким и интересным. Ребёнок тренирует внимание, память и мышление, развивает речь, воображение и физическую активность. Каждое упражнение превращается в увлекательное приключение, где можно радоваться результатам и гордиться своими успехами.</p><div class="words"><span class="s3" style="--r:-3deg">внимание</span><span class="s2" style="--r:2deg">мышление</span><span class="s1" style="--r:-1deg">моторика</span><span class="s3" style="--r:4deg">речь</span><span class="s4" style="--r:-2deg">воображение</span></div><div class="reels rv"><button class="reel" aria-label="Включить звук"><video src="v/r1.mp4" poster="v/r1.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button><button class="reel" aria-label="Включить звук"><video src="v/r2.mp4" poster="v/r2.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button><button class="reel" aria-label="Включить звук"><video src="v/r3.mp4" poster="v/r3.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button></div></div><div class="zc rv"><div class="ph a"><img src="img/r1-480.webp" srcset="img/r1-480.webp 480w, img/r1-960.webp 731w" sizes="(max-width:980px) 60vw, 360px" width="480" height="720" alt="" decoding="async" loading="lazy"></div><div class="ph b"><img src="img/r2-480.webp" srcset="img/r2-480.webp 480w, img/r2-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/r3-480.webp" srcset="img/r3-480.webp 480w, img/r3-960.webp 731w" sizes="(max-width:980px) 60vw, 360px" width="480" height="720" alt="" decoding="async" loading="lazy"></div><div class="ph d"><img src="img/r4-480.webp" srcset="img/r4-480.webp 480w, img/r4-960.webp 731w" sizes="(max-width:980px) 60vw, 360px" width="480" height="720" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--orange);color:var(--ink)">через игру</span></div></div>
-    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>02</b></span><h3>Эмоциональный интеллект</h3><p>Дети учатся замечать и называть свои чувства, понимать эмоции других и находить способы управлять ими. Сказки, игры, творчество и движение помогают освоить этот важный навык. Развитие эмоционального интеллекта становится основой дружбы, уверенности в себе и гармоничных отношений с окружающими.</p><div class="words"><span class="s3" style="--r:-2deg">чувства</span><span class="s2" style="--r:3deg">эмоции</span><span class="s4" style="--r:-1deg">настроение</span></div></div><div class="zc rv"><div class="ph a"><img src="img/e1-480.webp" srcset="img/e1-480.webp 480w, img/e1-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><div class="ph b"><img src="img/e2-480.webp" srcset="img/e2-480.webp 480w, img/e2-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/e3-480.webp" srcset="img/e3-480.webp 480w, img/e3-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="360" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--rose);color:var(--ink)">чувства</span></div></div>
-    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>03</b></span><h3>Клуб настольных игр</h3><p>Настольные игры развивают внимание, логику и стратегическое мышление, учат усидчивости и терпению. В процессе дети учатся работать в команде: радоваться победам и спокойно относиться к поражениям. Настоящая ценность клуба – это новые знания, навыки и радость общения.</p><div class="words"><span class="s2" style="--r:-2deg">команда</span><span class="s3" style="--r:3deg">друзья</span><span class="s4" style="--r:-1deg">общение</span></div><div class="reels rv"><button class="reel" aria-label="Включить звук"><video src="v/k1.mp4" poster="v/k1.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button></div></div><div class="zc rv"><div class="ph a"><img src="img/k1-480.webp" srcset="img/k1-480.webp 480w, img/k1-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="360" alt="" decoding="async" loading="lazy"></div><div class="ph b"><img src="img/k2-480.webp" srcset="img/k2-480.webp 480w, img/k2-960.webp 720w" sizes="(max-width:980px) 60vw, 360px" width="480" height="853" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/d3-480.webp" srcset="img/d3-480.webp 480w, img/d3-960.webp 920w" sizes="(max-width:980px) 60vw, 360px" width="480" height="290" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--terra);color:#fff">в команде</span></div></div>
-    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>04</b></span><h3>Творческие мастер-классы и спектакли</h3><p>На мастер-классах и камерных спектаклях с бумажными куклами дети рисуют, лепят, конструируют, создают поделки из разных материалов и проживают живые истории. Это помогает развивать воображение, креативность и уверенность в собственных идеях. Занятия формируют терпение, самостоятельность, речь и умение видеть красоту в самых простых вещах.</p><div class="words"><span class="s4" style="--r:-2deg">креативность</span><span class="s3" style="--r:2deg">фантазия</span><span class="s2" style="--r:-1deg">творчество</span></div><div class="reels rv"><button class="reel" aria-label="Включить звук"><video src="v/t1.mp4" poster="v/t1.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button><button class="reel" aria-label="Включить звук"><video src="v/t2.mp4" poster="v/t2.jpg" muted loop playsinline preload="none"></video><span class="snd">🔇</span></button></div></div><div class="zc rv"><div class="ph a live-ph"><div class="live" aria-label="Пальчиковые куклы"><img class="lb" src="img/pup-base.webp" width="900" height="1200" alt="Пальчиковые куклы на руке ребёнка" loading="lazy"><img class="pp" src="img/pup-shark.webp" alt="" style="left:9.50%;top:40.12%;width:18.92%;transform-origin:77.5% 64.3%;--i:0"><img class="pp" src="img/pup-parrot.webp" alt="" style="left:29.67%;top:38.88%;width:10.00%;transform-origin:46.3% 97.6%;--i:1"><img class="pp" src="img/pup-dino.webp" alt="" style="left:36.17%;top:27.69%;width:12.50%;transform-origin:44.2% 98.1%;--i:2"><img class="pp" src="img/pup-mouse.webp" alt="" style="left:44.33%;top:40.25%;width:23.83%;transform-origin:22.7% 97.3%;--i:3"><img class="pp" src="img/pup-frog.webp" alt="" style="left:47.33%;top:55.19%;width:25.33%;transform-origin:21.0% 97.2%;--i:4"></div></div><div class="ph b"><img src="img/t4-480.webp" srcset="img/t4-480.webp 480w, img/t4-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="320" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/t3-480.webp" srcset="img/t3-480.webp 480w, img/t3-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><div class="ph d"><img src="img/t1-480.webp" srcset="img/t1-480.webp 480w, img/t1-960.webp 960w" sizes="(max-width:980px) 60vw, 360px" width="480" height="640" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--honey);color:var(--ink)">творчество</span></div></div>
-    <div class="zrow"><div class="ztx rv"><span class="cnt"><b>05</b></span><h3>Книжный клуб для родителей</h3><p>Клуб помогает находить ответы на вопросы воспитания и чувствовать поддержку. Участники читают и обсуждают книги о детях, делятся опытом, знакомятся с новыми подходами и идеями. Это пространство доверия и вдохновения, где родители растут вместе со своими детьми.</p><div class="words"><span class="s3" style="--r:-2deg">поддержка</span><span class="s2" style="--r:2deg">опыт</span><span class="s4" style="--r:-1deg">вдохновение</span></div></div><div class="zc rv"><div class="ph a"><img src="img/d5-480.webp" srcset="img/d5-480.webp 480w, img/d5-960.webp 920w" sizes="(max-width:980px) 60vw, 360px" width="480" height="286" alt="" decoding="async" loading="lazy"></div><div class="ph b"><img src="img/p10-480.webp" srcset="img/p10-480.webp 480w, img/p10-960.webp 706w" sizes="(max-width:980px) 60vw, 360px" width="480" height="405" alt="" decoding="async" loading="lazy"></div><div class="ph c"><img src="img/p11-480.webp" srcset="img/p11-480.webp 480w, img/p11-960.webp 704w" sizes="(max-width:980px) 60vw, 360px" width="480" height="406" alt="" decoding="async" loading="lazy"></div><span class="note" style="background:var(--purple);color:#fff">для родителей</span></div></div>
   </div>
 </section>
 
-<div class="ribbon" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path id="rb2" class="band" style="stroke:var(--khaki)" d="M-60 80 C 300 200, 560 30, 840 120 S 1260 200, 1520 70"/><text dy="10" style="fill:#f8f1e4"><textPath class="rbt" data-dir="-1" href="#rb2">внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ внимание ✦ память ✦ моторика ✦ речь ✦ воображение ✦ мышление ✦ </textPath></text></svg></div>
-
-<!-- 6. ОБРАЗОВАНИЕ -->
+<!-- 5. ОБРАЗОВАНИЕ -->
 <section class="edu" id="edu" data-ff="6" data-leaf="2">
   <div class="wrap">
     <h2 class="d rvh"><span class="ln"><span>Образо<span class="o">вание</span></span></span></h2>
@@ -546,7 +564,7 @@ nav a:hover{background:rgba(248,241,228,.16)}
   </div>
 </section>
 
-<!-- 7. КОНТАКТЫ -->
+<!-- 6. КОНТАКТЫ -->
 <section class="contact" id="contact" data-ff="8" data-leaf="4">
   <div class="glow"></div>
   <div class="fluff fo sit" style="right:4%;top:60px;width:180px" aria-hidden="true"><div class="fb">
@@ -568,9 +586,8 @@ nav a:hover{background:rgba(248,241,228,.16)}
 <a href="https://t.me/yulia_resh" target="_blank" rel="noopener"><i style="background:#2aabee"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg></i><span>Telegram<small>@yulia_resh</small></span></a>
 </div>
   </div>
-  <div class="foot"><div class="wrap row"><span>Юлия Решетова – методолог, автор развивающих книг</span><span>Онлайн и офлайн</span><span>Демо-концепция для Тильды</span></div><div class="word" id="word" data-t="Решетова"></div></div>
+  <div class="foot"><div class="wrap row"><span>Юлия Решетова – методолог, автор развивающих книг</span><span>Онлайн и офлайн</span><span>Демо-концепция для Тильды</span></div></div>
 </section>
-
 <div class="demo-note">Демо · концепция для Тильды</div>
 <script>
 (()=>{
