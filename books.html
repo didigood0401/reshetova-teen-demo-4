@@ -386,6 +386,15 @@ nav a:hover{background:rgba(248,241,228,.16)}
 @media(max-width:420px){.val{font-size:15px;padding:18px}}
 
 
+/* ленты – прозрачнее и легче; без большой фамилии в подвале */
+.ribbon{height:180px;margin:-56px 0 -56px}
+.ribbon .band{stroke-width:52;opacity:.5}
+.ribbon text{font-family:Geologica,Arial,sans-serif;font-weight:400;font-size:21px;letter-spacing:.08em;opacity:.8}
+.foot{margin-top:70px;padding:26px 0 26px}
+@media(max-width:560px){.ribbon{height:140px;margin:-40px 0 -40px}.ribbon .band{stroke-width:60}.ribbon text{font-size:24px}}
+.ribbon text{white-space:pre}
+.ribbon .sym{font-size:1.45em;opacity:.9}
+
 .fluff{position:absolute;width:250px;z-index:4;pointer-events:auto}
 .fluff .fb{position:relative;aspect-ratio:520/560;animation:breathe 3.6s ease-in-out infinite;transform-origin:50% 100%;transition:transform .5s var(--e)}
 @keyframes breathe{50%{transform:scale(1.025,.975)}}
@@ -471,7 +480,7 @@ nav a:hover{background:rgba(248,241,228,.16)}
   </div>
 </section>
 
-<div class="ribbon" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path id="rb3" class="band" style="stroke:var(--pist)" d="M-60 150 C 260 30, 520 210, 780 115 S 1240 20, 1520 110"/><text dy="10" style="fill:#2b1a10"><textPath class="rbt" data-dir="1" href="#rb3">книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ книги ✦ тетради ✦ игры на липучках ✦ через игру и в удовольствие ✦ </textPath></text></svg></div>
+<div class="ribbon" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none"><path id="rb3" class="band" style="stroke:var(--pist)" d="M-60 150 C 260 30, 520 210, 780 115 S 1240 20, 1520 110"/><text dy="10" style="fill:#2b1a10"><textPath class="rbt" data-dir="1" href="#rb3">книги <tspan class="sym">✎︎</tspan>  тетради <tspan class="sym">✐︎</tspan>  игры на липучках <tspan class="sym">✿︎</tspan>  через игру и в удовольствие <tspan class="sym">☺︎</tspan>  книги <tspan class="sym">✎︎</tspan>  тетради <tspan class="sym">✐︎</tspan>  игры на липучках <tspan class="sym">✿︎</tspan>  через игру и в удовольствие <tspan class="sym">☺︎</tspan>  книги <tspan class="sym">✎︎</tspan>  тетради <tspan class="sym">✐︎</tspan>  игры на липучках <tspan class="sym">✿︎</tspan>  через игру и в удовольствие <tspan class="sym">☺︎</tspan>  книги <tspan class="sym">✎︎</tspan>  тетради <tspan class="sym">✐︎</tspan>  игры на липучках <tspan class="sym">✿︎</tspan>  через игру и в удовольствие <tspan class="sym">☺︎</tspan>  книги <tspan class="sym">✎︎</tspan>  тетради <tspan class="sym">✐︎</tspan>  игры на липучках <tspan class="sym">✿︎</tspan>  через игру и в удовольствие <tspan class="sym">☺︎</tspan>  книги <tspan class="sym">✎︎</tspan>  тетради <tspan class="sym">✐︎</tspan>  игры на липучках <tspan class="sym">✿︎</tspan>  через игру и в удовольствие <tspan class="sym">☺︎</tspan>  </textPath></text></svg></div>
 
 <section class="contact pub" id="contact" data-ff="6" data-leaf="3">
   <div class="glow"></div>
@@ -495,7 +504,7 @@ nav a:hover{background:rgba(248,241,228,.16)}
 <a href="https://t.me/yulia_resh" target="_blank" rel="noopener"><i style="background:#2aabee"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.3 18.7 19c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.6 3c.9-.3 1.6.2 1.3 1.3z"/></svg></i><span>Telegram<small>@yulia_resh</small></span></a>
 </div>
   </div>
-  <div class="foot"><div class="wrap row"><span>Юлия Решетова – методолог, педагог, автор книг</span><span>Страница «Мои издания»</span></div><div class="word" id="word" data-t="Издания"></div></div>
+  <div class="foot"><div class="wrap row"><span>Юлия Решетова – методолог, педагог, автор книг</span><span>Страница «Мои издания»</span></div></div>
 </section>
 
 <div class="demo-note">Демо · концепция для Тильды</div>
