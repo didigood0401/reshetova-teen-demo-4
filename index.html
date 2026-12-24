@@ -692,7 +692,7 @@ const rb=$$('.rbt').map(t=>({t,per:0,dir:+(t.dataset.dir||1)}));const t0=perform
 // история занятий
 const story=$('#story'),sls=$$('.sl'),dks=$$('.dk'),dots=$$('.dots button');let act=-1;
 function setAct(k){if(k===act)return;dks.forEach((d,j)=>{d.classList.toggle('on',j===k);d.classList.toggle('out',j<k)});sls.forEach((s,j)=>s.classList.toggle('on',j===k));dots.forEach((d,j)=>d.classList.toggle('on',j===k));act=k}
-if(story){setAct(0);dots.forEach((d,j)=>d.onclick=()=>{const top=story.offsetTop+(story.offsetHeight-innerHeight)*(j+.5)/sls.length;scrollTo({top,behavior:rm?'auto':'smooth'})})}
+if(story){setAct(0);dots.forEach((d,j)=>d.onclick=()=>{const top=story.getBoundingClientRect().top+scrollY+(story.offsetHeight-innerHeight)*(j+.5)/sls.length;scrollTo({top,behavior:rm?'auto':'smooth'})})}
 const hdr=$('#hdr');let ly=0,tk=0;
 function frame(){tk=0;const y=scrollY,vh=innerHeight;if(hdr){hdr.classList.toggle('hide',y>ly&&y>300);hdr.classList.toggle('sc',y>60);ly=y}
  if(say&&!rm){const r=say.getBoundingClientRect();const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.3)));const k=Math.round(p*words.length);words.forEach((x,j)=>x.classList.toggle('on',j<k))}
